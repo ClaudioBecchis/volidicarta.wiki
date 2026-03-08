@@ -29,17 +29,21 @@
 
 ## Versione attuale
 
-**v1.2.0** — [Changelog completo](https://github.com/ClaudioBecchis/volidicarta/blob/master/CHANGELOG.md)
+**v1.3.0** — [Changelog completo](https://github.com/ClaudioBecchis/volidicarta/blob/master/CHANGELOG.md)
+
+### Novità v1.3.0
+- Fix crash APK critico in schermata Cerca (BUG-J 🔴)
+- Fix crash e spinner bloccato in Wishlist, Le mie recensioni, Dettaglio libro (BUG-K/L/M 🟡)
+- Sessione scaduta in WriteReview mostra messaggio anziché crashare (BUG-N 🟡)
+- Validazione date lettura: la data di fine non può precedere l'inizio (BUG-R 🟢)
+- StatsScreen completamente localizzata (BUG-S 🟢) e WishlistScreen usa chiave i18n (BUG-T 🟢)
+- Versione in "Info App" letta dinamicamente da `package_info_plus` (BUG-U 🟢)
+
+### Novità v1.2.0
+- Filtro lingua con ChoiceChip 🇮🇹 ITA / 🇬🇧 ENG / 🌐 Tutti nella ricerca
+- Condivisione nativa del libro via foglio di sistema (`share_plus`)
+- i18n completa in 10 lingue; dark mode profonda nelle card
 
 ---
 
 *Sviluppato da [Claudio Becchis](https://polariscore.it) · Flutter · SQLite · Supabase*
-
-### Novità v1.2.0
-- Filtro lingua con chip 🇮🇹/🇬🇧/🌐 nella ricerca (sostituisce il vecchio toggle)
-- Condivisione nativa del libro tramite foglio di condivisione del sistema (share_plus)
-- i18n completa: tutte le stringhe UI tradotte in 10 lingue
-- Dark mode profonda: colori decorativi nelle card ora dark-aware
-- Test automatici reali con sqflite_ffi (db + semver)
-- Fix crash APK su Android: try/catch in Dashboard e Statistiche (BUG-H, BUG-I)
-- Fix UAC timing su Windows (BUG-G)
