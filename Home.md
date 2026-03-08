@@ -29,14 +29,17 @@
 
 ## Versione attuale
 
-**v1.1.0** — [Changelog completo](https://github.com/ClaudioBecchis/volidicarta/blob/master/CHANGELOG.md)
+**v1.2.0** — [Changelog completo](https://github.com/ClaudioBecchis/volidicarta/blob/master/CHANGELOG.md)
 
 ---
 
 *Sviluppato da [Claudio Becchis](https://polariscore.it) · Flutter · SQLite · Supabase*
 
-### Novità v1.1.0
-- Dark mode completa in tutte le schermate (segue il tema del sistema)
-- Statistiche per genere e per anno di lettura
-- Lista "Da leggere": ricerca e ordinamento
-- Pulsante condividi nel dettaglio libro
+### Novità v1.2.0
+- Filtro lingua con chip 🇮🇹/🇬🇧/🌐 nella ricerca (sostituisce il vecchio toggle)
+- Condivisione nativa del libro tramite foglio di condivisione del sistema (share_plus)
+- i18n completa: tutte le stringhe UI tradotte in 10 lingue
+- Dark mode profonda: colori decorativi nelle card ora dark-aware
+- Test automatici reali con sqflite_ffi (db + semver)
+- Fix crash APK su Android: try/catch in Dashboard e Statistiche (BUG-H, BUG-I)
+- Fix UAC timing su Windows (BUG-G)
