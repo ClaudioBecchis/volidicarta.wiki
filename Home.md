@@ -29,8 +29,14 @@
 
 ## Versione attuale
 
-**v1.0.9** — [Changelog completo](https://github.com/ClaudioBecchis/volidicarta/blob/master/CHANGELOG.md)
+**v1.1.0** — [Changelog completo](https://github.com/ClaudioBecchis/volidicarta/blob/master/CHANGELOG.md)
 
 ---
 
 *Sviluppato da [Claudio Becchis](https://polariscore.it) · Flutter · SQLite · Supabase*
+
+### Novità v1.1.0
+- Dark mode completa in tutte le schermate (segue il tema del sistema)
+- Statistiche per genere e per anno di lettura
+- Lista "Da leggere": ricerca e ordinamento
+- Pulsante condividi nel dettaglio libro
