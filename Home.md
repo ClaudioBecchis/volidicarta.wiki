@@ -29,7 +29,11 @@
 
 ## Versione attuale
 
-**v1.3.2** — [Changelog completo](https://github.com/ClaudioBecchis/volidicarta/blob/master/CHANGELOG.md)
+**v1.3.3** — [Changelog completo](https://github.com/ClaudioBecchis/volidicarta/blob/master/CHANGELOG.md)
+
+### Novità v1.3.3
+- Guard Supabase nel service layer — elimina StateError su tutti gli screen (BUG-NEW-A 🔴)
+- Profile network_security_config esplicito (BUG-NEW-D)
 
 ### Novità v1.3.2
 - Fix crash salvataggio Windows: db usa getApplicationSupportDirectory() (BUG-DB 🔴)
