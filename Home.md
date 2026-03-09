@@ -29,7 +29,12 @@
 
 ## Versione attuale
 
-**v1.3.0** — [Changelog completo](https://github.com/ClaudioBecchis/volidicarta/blob/master/CHANGELOG.md)
+**v1.3.1** — [Changelog completo](https://github.com/ClaudioBecchis/volidicarta/blob/master/CHANGELOG.md)
+
+### Novità v1.3.1
+- Fix crash avvio Android: `LoginScreen` accedeva a `Supabase.instance` prima dell'inizializzazione (BUG-V 🔴)
+- Fix rimozione dalla wishlist senza try/catch (BUG-W 🟡)
+- `main()` e `SplashScreen` protetti con try/catch e guard Supabase
 
 ### Novità v1.3.0
 - Fix crash APK critico in schermata Cerca (BUG-J 🔴)
