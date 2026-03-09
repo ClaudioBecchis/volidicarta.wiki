@@ -29,7 +29,12 @@
 
 ## Versione attuale
 
-**v1.3.1** — [Changelog completo](https://github.com/ClaudioBecchis/volidicarta/blob/master/CHANGELOG.md)
+**v1.3.2** — [Changelog completo](https://github.com/ClaudioBecchis/volidicarta/blob/master/CHANGELOG.md)
+
+### Novità v1.3.2
+- Fix crash salvataggio Windows: db usa getApplicationSupportDirectory() (BUG-DB 🔴)
+- i18n: 10 stringhe hardcoded localizzate in 10 lingue (BUG-I18N 🟢)
+- Community screen protetta con try/catch (BUG-Y 🟢)
 
 ### Novità v1.3.1
 - Fix crash avvio Android: `LoginScreen` accedeva a `Supabase.instance` prima dell'inizializzazione (BUG-V 🔴)
