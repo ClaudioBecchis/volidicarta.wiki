@@ -29,16 +29,14 @@
 
 ## Versione attuale
 
-**v1.3.3** — [Changelog completo](https://github.com/ClaudioBecchis/volidicarta/blob/master/CHANGELOG.md)
+**v1.3.13** — [Changelog completo](https://github.com/ClaudioBecchis/volidicarta/blob/master/CHANGELOG.md)
 
-### Novità v1.3.3
-- Guard Supabase nel service layer — elimina StateError su tutti gli screen (BUG-NEW-A 🔴)
-- Profile network_security_config esplicito (BUG-NEW-D)
-
-### Novità v1.3.2
-- Fix crash salvataggio Windows: db usa getApplicationSupportDirectory() (BUG-DB 🔴)
-- i18n: 10 stringhe hardcoded localizzate in 10 lingue (BUG-I18N 🟢)
-- Community screen protetta con try/catch (BUG-Y 🟢)
+### Novità v1.3.13
+- Bug fix: crash null username/book_id/rating/anno in più schermate
+- GDPR: dialog consenso privacy al primo avvio + gestione in Impostazioni
+- Auto-update silenzioso: aggiornamento Android scaricato in background, avvia wizard installazione nativo
+- Ricerca italiana migliorata: doppia query parallela con filtro lingua
+- Link GitHub cliccabile nella home
 
 ### Novità v1.3.1
 - Fix crash avvio Android: `LoginScreen` accedeva a `Supabase.instance` prima dell'inizializzazione (BUG-V 🔴)
