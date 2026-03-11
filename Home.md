@@ -29,14 +29,14 @@
 
 ## Versione attuale
 
-**v1.3.13** — [Changelog completo](https://github.com/ClaudioBecchis/volidicarta/blob/master/CHANGELOG.md)
+**v1.3.19** — [Changelog completo](https://github.com/ClaudioBecchis/volidicarta/blob/master/CHANGELOG.md)
 
-### Novità v1.3.13
-- Bug fix: crash null username/book_id/rating/anno in più schermate
-- GDPR: dialog consenso privacy al primo avvio + gestione in Impostazioni
-- Auto-update silenzioso: aggiornamento Android scaricato in background, avvia wizard installazione nativo
-- Ricerca italiana migliorata: doppia query parallela con filtro lingua
-- Link GitHub cliccabile nella home
+### Novità v1.3.19
+- Fix permessi admin su login/logout
+- Fix backup cloud recensioni private (tabella `user_reviews` aggiunta a Supabase)
+- Fix statistiche "Libri per anno" — usa data di fine lettura
+- Fix libri dalla ricerca ora mantengono il genere nella wishlist
+- Dialog aggiornamento mostra la versione disponibile prima di installare
 
 ### Novità v1.3.1
 - Fix crash avvio Android: `LoginScreen` accedeva a `Supabase.instance` prima dell'inizializzazione (BUG-V 🔴)
